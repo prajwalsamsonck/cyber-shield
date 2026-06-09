@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Dark operations dashboard canvas. */
+body {
+  @apply bg-cyber-bg text-slate-200 min-h-screen;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='4' height='4'%3E%3Ccircle cx='1' cy='1' r='0.5' fill='%2322d3ee' opacity='0.08'/%3E%3C/svg%3E");
+}
+
+#root {
+  @apply min-h-screen;
+}
+
+/* Reusable translucent panel. */
+@layer components {
+  .glass-panel {
+    @apply rounded-xl border border-cyan-500/10 bg-slate-900/40 backdrop-blur-xl shadow-card;
+  }
+}
